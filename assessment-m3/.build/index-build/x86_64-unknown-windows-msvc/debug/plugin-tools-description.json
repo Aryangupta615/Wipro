@@ -1,0 +1,867 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.xctest",
+      "coverageBinaryPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.xctest",
+      "packagePath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3",
+      "productName" : "AssessmentM3PackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+    "AssessmentM3PackageDiscoveredTests"
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.AssessmentM3PackageDiscoveredTests-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\sources",
+      "importPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\NetworkingUIKitCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\all-discovered-tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version--3E55C555869CA8CB.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCoreTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AssessmentM3PackageDiscoveredTests",
+      "moduleOutputPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\AssessmentM3PackageDiscoveredTests.swiftmodule",
+      "objects" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\NetworkingUIKitCoreTests.swift.o",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\all-discovered-tests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\include\\AssessmentM3PackageDiscoveredTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "assessment_m3"
+      ],
+      "outputFileMapPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\AssessmentM3PackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\NetworkingUIKitCoreTests.swift",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\all-discovered-tests.swift"
+      ],
+      "tempsPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.AssessmentM3PackageTests-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\sources",
+      "importPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.derived\\runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version--3E55C555869CA8CB.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCoreTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\AssessmentM3PackageDiscoveredTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AssessmentM3PackageTests",
+      "moduleOutputPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\AssessmentM3PackageTests.swiftmodule",
+      "objects" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\include\\AssessmentM3PackageTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "assessment_m3"
+      ],
+      "outputFileMapPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\AssessmentM3PackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.derived\\runner.swift"
+      ],
+      "tempsPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NetworkingUIKitCore-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\sources",
+      "importPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryUser.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\ProfileFormValidator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\UserDirectoryService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version--3E55C555869CA8CB.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NetworkingUIKitCore",
+      "moduleOutputPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCore.swiftmodule",
+      "objects" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\DirectoryUser.swift.o",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\DirectoryViewModel.swift.o",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\ProfileFormValidator.swift.o",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\UserDirectoryService.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\include\\NetworkingUIKitCore-Swift.h",
+        "-swift-version",
+        "6",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "assessment_m3"
+      ],
+      "outputFileMapPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCore.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryUser.swift",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryViewModel.swift",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\ProfileFormValidator.swift",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\UserDirectoryService.swift"
+      ],
+      "tempsPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NetworkingUIKitCoreTests-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build\\sources",
+      "importPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Tests\\NetworkingUIKitCoreTests\\NetworkingUIKitCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version--3E55C555869CA8CB.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NetworkingUIKitCoreTests",
+      "moduleOutputPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCoreTests.swiftmodule",
+      "objects" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build\\NetworkingUIKitCoreTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-swift-version",
+        "6",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "assessment_m3"
+      ],
+      "outputFileMapPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\NetworkingUIKitCoreTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Tests\\NetworkingUIKitCoreTests\\NetworkingUIKitCoreTests.swift"
+      ],
+      "tempsPath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "AssessmentM3PackageDiscoveredTests" : [
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "AssessmentM3PackageDiscoveredTests",
+      "-package-name",
+      "assessment_m3",
+      "-c",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\NetworkingUIKitCoreTests.swift",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\all-discovered-tests.swift",
+      "-I",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\include\\AssessmentM3PackageDiscoveredTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "assessment_m3",
+      "-driver-use-frontend-path",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe"
+    ],
+    "AssessmentM3PackageTests" : [
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "AssessmentM3PackageTests",
+      "-package-name",
+      "assessment_m3",
+      "-c",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.derived\\runner.swift",
+      "-I",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\include\\AssessmentM3PackageTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "assessment_m3",
+      "-driver-use-frontend-path",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe"
+    ],
+    "NetworkingUIKitCore" : [
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "NetworkingUIKitCore",
+      "-package-name",
+      "assessment_m3",
+      "-c",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryUser.swift",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryViewModel.swift",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\ProfileFormValidator.swift",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\UserDirectoryService.swift",
+      "-I",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\include\\NetworkingUIKitCore-Swift.h",
+      "-swift-version",
+      "6",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "assessment_m3",
+      "-driver-use-frontend-path",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe"
+    ],
+    "NetworkingUIKitCoreTests" : [
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "NetworkingUIKitCoreTests",
+      "-package-name",
+      "assessment_m3",
+      "-c",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Tests\\NetworkingUIKitCoreTests\\NetworkingUIKitCoreTests.swift",
+      "-I",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-swift-version",
+      "6",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\SDKs\\Windows.sdk",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\XCTest-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Platforms\\6.4.2\\Windows.platform\\Developer\\Library\\Testing-6.4.2\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "assessment_m3",
+      "-driver-use-frontend-path",
+      "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe"
+    ]
+  },
+  "targetDependencyMap" : {
+    "AssessmentM3PackageDiscoveredTests" : [
+      "NetworkingUIKitCoreTests",
+      "NetworkingUIKitCore"
+    ],
+    "AssessmentM3PackageTests" : [
+      "AssessmentM3PackageDiscoveredTests",
+      "NetworkingUIKitCoreTests",
+      "NetworkingUIKitCore"
+    ],
+    "NetworkingUIKitCore" : [
+
+    ],
+    "NetworkingUIKitCoreTests" : [
+      "NetworkingUIKitCore"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : [
+      {
+
+      }
+    ]
+  },
+  "writeCommands" : {
+    "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\NetworkingUIKitCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\all-discovered-tests.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\sources"
+    },
+    "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.derived\\runner.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\sources"
+    },
+    "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryUser.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\DirectoryViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\ProfileFormValidator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Sources\\NetworkingUIKitCore\\UserDirectoryService.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCore.build\\sources"
+    },
+    "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\Tests\\NetworkingUIKitCoreTests\\NetworkingUIKitCoreTests.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\NetworkingUIKitCoreTests.build\\sources"
+    },
+    "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version--3E55C555869CA8CB.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\Welcome\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.4.2+Asserts\\usr\\bin\\swiftc.exe"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version--3E55C555869CA8CB.txt"
+    }
+  }
+}

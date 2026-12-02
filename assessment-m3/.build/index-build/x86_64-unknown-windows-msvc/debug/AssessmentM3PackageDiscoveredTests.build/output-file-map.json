@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\primary.swiftdeps"
+  },
+  "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\NetworkingUIKitCoreTests.swift": {
+    "dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\NetworkingUIKitCoreTests.d",
+    "object": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\NetworkingUIKitCoreTests.swift.o",
+    "swiftmodule": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\NetworkingUIKitCoreTests~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\NetworkingUIKitCoreTests.swiftdeps",
+    "diagnostics": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\NetworkingUIKitCoreTests.dia"  },
+  "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.derived\\all-discovered-tests.swift": {
+    "dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\all-discovered-tests.d",
+    "object": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\all-discovered-tests.swift.o",
+    "swiftmodule": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\all-discovered-tests~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\all-discovered-tests.swiftdeps",
+    "diagnostics": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageDiscoveredTests.build\\all-discovered-tests.dia"  }
+}

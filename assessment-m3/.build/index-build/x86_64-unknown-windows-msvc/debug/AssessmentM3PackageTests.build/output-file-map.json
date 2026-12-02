@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\primary.swiftdeps"
+  },
+  "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.derived\\runner.swift": {
+    "dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\runner.d",
+    "object": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\runner.swift.o",
+    "swiftmodule": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\runner~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\runner.swiftdeps",
+    "diagnostics": "C:\\Users\\Welcome\\Desktop\\Wipro\\assessment-m3\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\AssessmentM3PackageTests.build\\runner.dia"  }
+}
